@@ -1,0 +1,2 @@
+- don't keep logs so we don't have issues with the court
+- we can keep them for real-time debug and delete them after that (1m or something)
