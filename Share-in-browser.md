@@ -4,6 +4,6 @@ We can use https://github.com/webtorrent/webtorrent
 
 # Implementation
 
-- egui to build the GUI in wasm
-- from there call js to use we torrent
-- for starters we'll rely on the public tracker and DHT linked from magnet link but in future as we want to offer more privacy we'll implement our own
+1. egui to build the GUI in wasm
+2. from there call js to use we torrent
+3. for starters we'll rely on the public tracker and DHT linked from magnet link but in future as we want to offer more privacy we'll implement our own
